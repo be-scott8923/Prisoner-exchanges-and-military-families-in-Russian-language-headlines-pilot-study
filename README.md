@@ -1,5 +1,6 @@
-# Prisoner-exchanges-and-military-families-in-Russian-language-headlines-pilot-study
-A pilot study of Russian-language news media confronting headlines on prisoner exchanges and military exchanges sampled from the GTLED databes between 5 November 2026 and 4 December 2026. Exercise developed on Google Colab and with the assistance of Claude AI. It combines computational text analysis with a small manual coding exercise.
+# Prisoner exchanges and military families in Russian-language headlines
+
+Exploratory, one-week project (GDELT, 5 November to 4 December 2026). It combines computational text analysis with a small manual coding exercise.
 
 > **Status:** descriptive and exploratory. It covers headlines only, one month, and one coder. Nothing here is a general claim about Russian media.
 
@@ -46,10 +47,10 @@ How do Russian-language news headlines frame prisoner exchanges and military fam
 | `advocacy` | Relatives or family organisations speak or act publicly to demand something |
 | `other` | Anything else |
 
-   If a title fits two frames, the main topic of the title decides. Intra-coder consistency: [X/15 identical codes on a blind recode of 15 random titles].
+   If a title fits two frames, the main topic of the title decides. Intra-coder consistency: not yet measured. A blind recode of 15 randomly sampled titles (seed 42) is planned, and the notebook contains the cells to run it.
 5. **Sensitivity check (exploratory, run separately from the pipeline).** A wider search for kinship terms (female and male: mother, wife, relatives, father, husband, son, brother) within 80 characters of "плен", read by hand. This cell is in the notebook but needs the full monthly CSV, so it does not run from the derived files alone.
 
-## Findings (draft: rewrite in your own words)
+## Findings
 
 All statements are descriptive, for this corpus and this month.
 
@@ -74,7 +75,7 @@ All statements are descriptive, for this corpus and this month.
 - **One month, 3 peaks.** Not enough to separate events from trends.
 - **Filters are lexical.** They miss paraphrases (for example families mentioned without kinship words) and they catch false positives: the stem "сво" has no word boundary, and one additional false positive was found on a symmetric variant of one pattern (a foreign institutional event). Precision is checked only by reading samples.
 - **Search terms shape the finding on gender** (mothers and wives are in the patterns, fathers and husbands are not).
-- **One coder, 53 titles.** The consistency check uses 15 titles and is not a reliability coefficient.
+- **One coder, 53 titles.** No reliability check is reported yet. The planned recode of 15 titles would give a rough consistency figure, not a reliability coefficient.
 - **Duplicates.** The same story is reproduced by several outlets: 329 unique titles among 350 on exchanges, 52 unique among 53 on families.
 - **Mixed origins.** The corpus includes Ukrainian outlets publishing in Russian (for example two of the top ten domains on exchanges) and aggregators (for example `news.mail.ru`, which republishes agency content). I did not code outlet origin, so statements about "Russian media" are not warranted.
 - **Lemmatisation errors.** `pymorphy3` misreads some proper names (for example one official's surname lemmatised as "sand"). One manual correction is applied in the figures and listed in the code.
