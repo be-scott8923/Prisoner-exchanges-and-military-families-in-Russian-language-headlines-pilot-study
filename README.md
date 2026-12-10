@@ -4,7 +4,7 @@ Exploratory, one-week project (GDELT, 5 November to 4 December 2026). It combine
 
 > **Status:** descriptive and exploratory. It covers headlines only, one month, and one coder. Nothing here is a general claim about Russian media.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USER/YOUR_REPO/blob/main/soldier_exchanges_headlines.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/be-scott8923/Prisoner-exchanges-and-military-families-in-Russian-language-headlines-pilot-study/blob/main/soldier_exchanges_headlines.ipynb)
 
 ## Quick start
 
