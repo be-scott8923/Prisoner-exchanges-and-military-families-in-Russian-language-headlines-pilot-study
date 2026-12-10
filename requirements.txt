@@ -1,0 +1,11 @@
+# Python >= 3.9
+pandas>=2.0
+matplotlib>=3.7
+
+# The lemma counts depend on these two: keep them pinned
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+
+# Part A only (BigQuery download); Colab already provides them. Uncomment for a local run.
+# google-cloud-bigquery
+# db-dtypes
