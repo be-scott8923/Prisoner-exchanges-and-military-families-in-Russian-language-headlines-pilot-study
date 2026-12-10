@@ -1,0 +1,8 @@
+# full monthly titles and any local cache: too large / not for the repository
+raw/
+gdelt_cache/
+
+# notebook and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
